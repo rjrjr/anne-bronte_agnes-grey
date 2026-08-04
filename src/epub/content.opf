@@ -46,7 +46,7 @@
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh94007953</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:abstract>A young woman tries to become independent and support her family by working as a governess far from home.</dc:abstract>
+		<meta property="schema:abstract">A young woman tries to become independent and support her family by working as a governess far from home.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;Agnes Grey&lt;/i&gt;, published in the month of December, 1847, is the debut novel of &lt;a href="https://standardebooks.org/ebooks/anne-bronte"&gt;Anne Brontë&lt;/a&gt;, writing under the pen name of Acton Bell. Written largely based on Anne’s own personal experiences as a governess, the novel tries to highlight what a governess’ work entailed in the 1800s and the consequences it had on the protagonist.&lt;/p&gt;
 			&lt;p&gt;Agnes, an eager young woman, tired of being treated as the youngest and filled with overwhelming ambition, takes on work as a governess for the rich and cruel Bloomfields. The unprecedented and abysmal depravity with which she is treated renders her lonely and isolated, missing her family, wanting to go back home.&lt;/p&gt;
